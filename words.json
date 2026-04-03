@@ -1,0 +1,22 @@
+{
+  "easy": [
+    "cat", "dog", "run", "jump", "fire", "ice", "sky", "tree", "bird", "fish",
+    "boat", "rain", "snow", "wind", "rock", "star", "moon", "sun", "fox", "bug",
+    "cap", "cup", "map", "pen", "key", "box", "pit", "net", "log", "ant"
+  ],
+  "medium": [
+    "arrow", "blade", "storm", "tower", "flame", "ghost", "sword", "shield", "magic", "power",
+    "laser", "robot", "ninja", "blast", "crash", "frost", "earth", "water", "light", "force",
+    "brave", "swift", "sharp", "guard", "toxic", "chaos", "cloud", "spark", "stone", "metal"
+  ],
+  "hard": [
+    "thunder", "eclipse", "phantom", "warrior", "dragon", "crystal", "gravity", "neutron", "quantum", "voltage",
+    "inferno", "blizzard", "tornado", "tsunami", "vortex", "silence", "harmony", "shadows", "diamond", "granite",
+    "nuclear", "fortress", "victory", "captain", "mission", "trigger", "faction", "balance", "counter", "rampage"
+  ],
+  "expert": [
+    "lightning", "explosion", "radiation", "venomous", "destroyer", "devastate", "annihilate", "obliterate",
+    "hurricane", "cataclysm", "avalanche", "apocalypse", "supremacy", "invincible", "bulletproof", "shockwave",
+    "cybernetic", "biohazard", "magnetism", "resonance"
+  ]
+}

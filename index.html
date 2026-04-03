@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Typing Defense</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-wrapper">
+    <canvas id="gameCanvas"></canvas>
+
+    <!-- HUD overlay -->
+    <div id="hud">
+      <div id="hud-left">
+        <span>❤️ <span id="health-display">100</span></span>
+      </div>
+      <div id="hud-center">
+        <span>⭐ <span id="score-display">0</span></span>
+      </div>
+      <div id="hud-right">
+        <span>🏆 Best: <span id="highscore-display">0</span></span>
+      </div>
+    </div>
+
+    <!-- Typing input -->
+    <div id="input-area">
+      <input
+        type="text"
+        id="word-input"
+        autocomplete="off"
+        autocorrect="off"
+        autocapitalize="off"
+        spellcheck="false"
+        placeholder="Type here..."
+        disabled
+      />
+    </div>
+
+    <!-- Start screen -->
+    <div id="start-screen" class="overlay">
+      <h1 class="game-title">TYPING DEFENSE</h1>
+      <p class="subtitle">Destroy enemies by typing their words!</p>
+      <div class="instructions">
+        <p>🎯 Type the word shown above each enemy</p>
+        <p>💥 Destroy them before they reach the base</p>
+        <p>⚡ Speed increases over time — stay sharp!</p>
+      </div>
+      <button id="start-btn" class="btn btn-primary">START GAME</button>
+      <p class="highscore-note">High Score: <span id="start-highscore">0</span></p>
+    </div>
+
+    <!-- Game over screen -->
+    <div id="gameover-screen" class="overlay hidden">
+      <h1 class="game-title">GAME OVER</h1>
+      <p id="final-score-text" class="subtitle"></p>
+      <p id="new-highscore-text" class="new-highscore hidden">🏆 New High Score!</p>
+      <button id="restart-btn" class="btn btn-primary">PLAY AGAIN</button>
+      <button id="menu-btn" class="btn btn-secondary">MAIN MENU</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
